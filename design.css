@@ -138,3 +138,17 @@ a[href*="instagram.com"],a[href*="facebook.com"]{display:inline-flex!important;f
 #contact a[href^="mailto:"]{order:5!important;display:block!important;width:fit-content!important;max-width:calc(100% - 16px)!important;margin:18px auto 6px!important;padding:12px 18px!important;background:transparent!important;color:var(--gold2)!important;border:1px solid rgba(201,164,92,.65)!important;border-radius:999px!important;font-size:clamp(.68rem,3.2vw,.95rem)!important;white-space:nowrap!important;overflow-wrap:normal!important;word-break:normal!important}
 #contact a[href*="instagram.com"]{order:6!important;transform:translate(34px,0)!important;border:none!important;background:transparent!important;border-radius:0!important;box-shadow:none!important}
 #contact a[title="Facebook"]{order:6!important;transform:translate(-34px,-78px)!important;border:none!important;background:transparent!important;border-radius:0!important;box-shadow:none!important;margin-bottom:-64px!important}
+
+/* Contact order v14 */
+#contact{display:block!important}
+#contact>div{display:flex!important;flex-direction:column!important;flex-wrap:nowrap!important;align-items:center!important;text-align:center!important}
+#contact>div>*{flex:0 1 auto!important;max-width:100%!important}
+#contact>div>h2{order:1!important}
+#contact>div>p:first-of-type{order:2!important;display:block!important}
+#contact>div>.num{order:3!important;margin:10px 0 4px!important}
+#contact>div>.btns{order:4!important;display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;gap:12px!important;justify-content:center!important;width:100%!important;max-width:560px!important}
+#contact>div .btn{flex:1 1 0!important;min-width:0!important;white-space:nowrap!important}
+#contact>div>p:last-of-type{order:5!important;display:block!important;width:100%!important;text-align:center!important;margin:0!important}
+#contact a[href^="mailto:"]{display:block!important;width:fit-content!important;max-width:calc(100% - 16px)!important;margin:18px auto 8px!important;padding:12px 18px!important;background:transparent!important;border:1px solid rgba(212,175,55,.55)!important;border-radius:999px!important;white-space:nowrap!important;font-size:clamp(.68rem,3.2vw,.95rem)!important}
+#contact a[href*="instagram.com"]{display:inline-block!important;order:6!important;transform:translate(34px,0)!important;border:none!important;background:transparent!important;border-radius:0!important;box-shadow:none!important;outline:none!important;margin:6px 0 0!important}
+#contact a[title="Facebook"]{display:inline-block!important;order:6!important;transform:translate(-34px,-52px)!important;border:none!important;background:transparent!important;border-radius:0!important;box-shadow:none!important;outline:none!important;margin:0 0 -44px!important}
