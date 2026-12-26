@@ -188,3 +188,10 @@ input,select,textarea{border-radius:0!important;border-color:#d9d2c2!important;p
 input:focus,select:focus,textarea:focus{border-color:var(--gold)!important;box-shadow:0 0 0 3px rgba(185,151,91,.22);outline:none}
 summary{cursor:pointer;min-height:44px}button,.btn{min-height:44px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+/* visual polish */
+section{padding-top:clamp(64px,7vw,96px);padding-bottom:clamp(64px,7vw,96px)}
+#consult .btns{align-items:flex-start}#consult .btn{height:auto;min-height:54px}
+.contact a[href^="mailto"]{overflow-wrap:anywhere;word-break:break-word}
+@media(max-width:820px){.hero h1{font-size:42px;white-space:nowrap}.hero .line{font-size:19px}.contact a[href^="mailto"]{font-size:15px}}
+#consult .xbtns{display:flex;gap:14px;align-items:flex-start}#consult .xbtns .btn{flex:1;height:54px}
+#consult form{display:block}#consult .xbtns{margin-top:20px}
