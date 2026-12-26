@@ -35,3 +35,11 @@ input,select,textarea{border-radius:14px!important;border:1px solid rgba(11,35,6
 footer{background:var(--navy)!important;color:#e9dfc9!important;border-top:3px solid var(--gold);padding:52px 20px!important}
 footer a{color:var(--gold2)!important}
 @media(max-width:700px){.hero{min-height:84vh;padding:42px 18px 54px!important}.hero img{width:158px!important;height:158px!important}main>section{padding:54px 18px!important}.card img{height:222px!important}.proj .imgs img{height:240px!important}header{padding:10px 14px!important}}
+
+.card{display:flex;flex-direction:column}
+.card figure{order:-1;margin:0!important}
+.card h3{margin-top:22px!important}
+#rights,.rights{max-width:none!important;width:100%;margin:0!important;border-radius:0!important;padding:76px max(20px,calc((100vw - 1180px)/2))!important;background:radial-gradient(900px 420px at 85% -10%,rgba(201,164,92,.3),transparent 60%),linear-gradient(160deg,var(--navy2),var(--navy))!important}
+.rights h2,#rights h2{text-align:start!important;color:#fff!important}
+.rights h2::after,#rights h2::after{margin:16px 0 0!important}
+@media(max-width:700px){#rights,.rights{padding:54px 18px!important}}
