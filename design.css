@@ -118,3 +118,10 @@ a[href*="instagram.com"],a[href*="facebook.com"]{display:inline-flex!important;f
 #contact .num{order:5!important}
 #contact .contact>a[title="Facebook"]{order:6!important;transform:translate(-34px,-78px)!important}
 #contact a[href*="instagram.com"]{transform:translate(34px,0)!important}
+
+#contact a[href^="mailto:"]{order:4!important}
+#contact a[href*="instagram.com"]{order:7!important}
+#contact a[title="Facebook"]{order:7!important}
+
+
+
