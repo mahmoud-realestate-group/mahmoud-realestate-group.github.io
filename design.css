@@ -61,6 +61,11 @@ a[href*="instagram.com"],a[href*="facebook.com"]{display:inline-flex!important;f
 #contact a[title="Facebook"],#contact a[href*="instagram.com"]{transform:none!important;margin:14px 7px 8px!important}
 
 
+#contact a[href*="instagram.com"],#contact a[title="Facebook"]{border:none!important;background:transparent!important;border-radius:0!important;box-shadow:none!important;outline:none!important}
+#contact a[href*="instagram.com"]:hover,#contact a[title="Facebook"]:hover{background:transparent!important}
+#contact a[href*="instagram.com"] img{width:34px!important;height:34px!important}
+#contact a[title="Facebook"]::before{width:34px;height:34px}
+
 #contact>div{display:flex!important;flex-wrap:wrap;justify-content:center;align-items:center;text-align:center;overflow:hidden;box-sizing:border-box;max-width:100%}
 #contact>div>*{flex:0 0 100%;box-sizing:border-box;max-width:100%}
 #contact>div .btn{flex:0 1 auto}
