@@ -151,3 +151,6 @@ section:has(.xchips){order:8}#consult{order:9}#faq{order:10}#notes{order:11}#con
 #properties .card h3{color:var(--navy)}
 #properties .card p{color:var(--mut)}
 .xgrid{align-items:start}
+.lang-select{font:inherit;font-size:14px;font-weight:700;cursor:pointer;padding:7px 12px;border-radius:3px;border:1px solid rgba(230,198,92,.65);background:var(--navy);color:#fff}
+.lang-select:hover,.lang-select:focus{border-color:var(--gold2);color:var(--gold2);outline:none}
+.lang-select option{background:#fff;color:var(--ink)}
