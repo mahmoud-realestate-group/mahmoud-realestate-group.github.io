@@ -147,3 +147,7 @@ section:has(.xchips){order:8}#consult{order:9}#faq{order:10}#notes{order:11}#con
 .rights,.contact,.xform{border-radius:3px!important}
 .contact a img{border-radius:9px!important}
 .contact div:has(>a[href^="mailto"]){display:flex;gap:22px;align-items:center;justify-content:center;flex-wrap:wrap}
+#properties .card{background:var(--paper)}
+#properties .card h3{color:var(--navy)}
+#properties .card p{color:var(--mut)}
+.xgrid{align-items:start}
