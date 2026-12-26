@@ -61,3 +61,4 @@ a[href*="instagram.com"],a[href*="facebook.com"]{display:inline-flex!important;f
 #contact a[title="Facebook"],#contact a[href*="instagram.com"]{transform:none!important;margin:14px 7px 8px!important}
 
 
+#contact{padding-bottom:96px!important}
