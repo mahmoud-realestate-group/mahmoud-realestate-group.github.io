@@ -61,6 +61,16 @@ a[href*="instagram.com"],a[href*="facebook.com"]{display:inline-flex!important;f
 #contact a[title="Facebook"],#contact a[href*="instagram.com"]{transform:none!important;margin:14px 7px 8px!important}
 
 
+#contact{display:block!important}
+#contact .contact{display:flex!important;flex-direction:column!important;align-items:center!important;text-align:center}
+#contact .contact>h2{order:1!important}
+#contact .contact>p:first-of-type{order:2!important;display:block!important}
+#contact .btns{order:3!important}
+#contact .contact>p:last-of-type{order:4!important;display:block!important;width:100%}
+#contact .num{order:5!important}
+#contact .contact>a[title="Facebook"]{order:6!important;transform:translate(-34px,-78px)!important}
+#contact a[href*="instagram.com"]{transform:translate(34px,0)!important}
+
 /* Contact order like Wix: heading, intro, buttons, email, phone/address line, social */
 #contact .contact h2{order:1}
 #contact .contact>p:first-of-type{order:2}
@@ -98,3 +108,13 @@ a[href*="instagram.com"],a[href*="facebook.com"]{display:inline-flex!important;f
 #contact a[title="Facebook"]{transform:translate(-34px,-78px)!important;margin-bottom:-64px!important}
 
 
+
+#contact{display:block!important}
+#contact .contact{display:flex!important;flex-direction:column!important;align-items:center!important;text-align:center}
+#contact .contact>h2{order:1!important}
+#contact .contact>p:first-of-type{order:2!important;display:block!important}
+#contact .btns{order:3!important}
+#contact .contact>p:last-of-type{order:4!important;display:block!important;width:100%}
+#contact .num{order:5!important}
+#contact .contact>a[title="Facebook"]{order:6!important;transform:translate(-34px,-78px)!important}
+#contact a[href*="instagram.com"]{transform:translate(34px,0)!important}
