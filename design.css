@@ -50,3 +50,6 @@ a[href*="facebook.com"]::before{content:"";width:27px;height:27px;background:url
 .rights h2,#rights h2{text-align:start!important;color:#fff!important}
 .rights h2::after,#rights h2::after{margin:16px 0 0!important}
 @media(max-width:700px){#rights,.rights{padding:54px 18px!important}}
+
+a[href*="instagram.com"],a[href*="facebook.com"]{position:static!important;top:auto!important;inset:auto!important;transform:none;vertical-align:middle!important}
+
