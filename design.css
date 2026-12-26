@@ -61,6 +61,18 @@ a[href*="instagram.com"],a[href*="facebook.com"]{display:inline-flex!important;f
 #contact a[title="Facebook"],#contact a[href*="instagram.com"]{transform:none!important;margin:14px 7px 8px!important}
 
 
+/* Contact order like Wix: heading, intro, buttons, email, phone/address line, social */
+#contact .contact h2{order:1}
+#contact .contact>p:first-of-type{order:2}
+#contact .btns{order:3;flex:0 0 100%!important;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+#contact .btn{border-radius:6px!important;background:linear-gradient(180deg,var(--gold2),var(--gold))!important;color:var(--navy)!important;min-width:min(260px,42vw)}
+#contact a[href^="mailto:"]{order:4;flex:0 0 100%!important;width:100%!important;max-width:100%!important;background:linear-gradient(180deg,var(--gold2),var(--gold))!important;color:var(--navy)!important;border:none!important;border-radius:6px!important;padding:16px!important}
+#contact .num{order:5;flex:0 0 100%!important;color:#e9dfc9;font-size:1rem;margin-top:14px}
+#contact a[href*="instagram.com"]{order:6;transform:translate(28px,0)!important}
+#contact a[title="Facebook"]{order:7;transform:translate(-28px,-66px)!important;background:none!important}
+#contact a[href*="instagram.com"] img{filter:sepia(1) saturate(2.2) hue-rotate(2deg) brightness(1.05);width:30px!important;height:30px!important}
+#contact a[title="Facebook"]::before{width:30px;height:30px}
+
 #contact a[href*="instagram.com"],#contact a[title="Facebook"]{border:none!important;background:transparent!important;border-radius:0!important;box-shadow:none!important;outline:none!important}
 #contact a[href*="instagram.com"]:hover,#contact a[title="Facebook"]:hover{background:transparent!important}
 #contact a[href*="instagram.com"] img{width:34px!important;height:34px!important}
