@@ -61,6 +61,12 @@ a[href*="instagram.com"],a[href*="facebook.com"]{display:inline-flex!important;f
 #contact a[title="Facebook"],#contact a[href*="instagram.com"]{transform:none!important;margin:14px 7px 8px!important}
 
 
+#contact>div{display:flex!important;flex-wrap:wrap;justify-content:center;align-items:center;text-align:center;overflow:hidden;box-sizing:border-box;max-width:100%}
+#contact>div>*{flex:0 0 100%;box-sizing:border-box;max-width:100%}
+#contact>div .btn{flex:0 1 auto}
+#contact>div a[href^="mailto:"]{flex:0 1 auto}
+#contact>div a[href*="instagram.com"],#contact>div a[title="Facebook"]{flex:0 0 54px!important}
+
 /* Mobile contact fix */
 #contact{display:flex!important;flex-wrap:wrap;justify-content:center;align-items:center;text-align:center;overflow:hidden}
 #contact>*{flex:0 0 100%;box-sizing:border-box;max-width:100%}
