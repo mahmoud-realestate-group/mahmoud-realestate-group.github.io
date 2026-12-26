@@ -56,3 +56,8 @@ a[href*="instagram.com"],a[href*="facebook.com"]{position:static!important;top:a
 
 a[href*="instagram.com"],a[href*="facebook.com"]{display:inline-flex!important;float:none!important;clear:none!important;transform:none!important;translate:none!important;margin:14px 7px 8px!important}
 
+
+#contact p{display:contents!important}
+#contact a[title="Facebook"],#contact a[href*="instagram.com"]{transform:none!important;margin:14px 7px 8px!important}
+
+
