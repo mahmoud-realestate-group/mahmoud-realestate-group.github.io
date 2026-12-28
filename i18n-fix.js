@@ -310,3 +310,47 @@
   setInterval(function () { var now = lang(); if (now !== last) { last = now; apply(); } }, 700);
   apply(); setTimeout(apply, 300); setTimeout(apply, 1200);
 })();
+
+
+/* Form placeholders and examples in English/Turkish; Arabic placeholders stay as in the HTML. */
+(function () {
+  'use strict';
+  var PH = {
+    'rq-name': ['Your name', 'Adınız'],
+    'rq-phone': ['+XX XXX XXX XXXX', '+XX XXX XXX XXXX'],
+    'rq-size': ['120', '120'],
+    'rq-notes': ['Example: a two-room apartment in Daraya, near the main road', 'Örnek: Daraya’da ana caddeye yakın iki odalı bir daire'],
+    'cname': ['Your name', 'Adınız'],
+    'cphone': ['+XX XXX XXX XXXX', '+XX XXX XXX XXXX'],
+    'cdet': ['Example: I am looking for a two-room apartment in Daraya, or I have a shop to rent', 'Örnek: Daraya’da iki odalı bir daire arıyorum veya kiralık bir dükkânım var']
+  };
+  var ORIGINAL = {};
+  Object.keys(PH).forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) ORIGINAL[id] = el.getAttribute('placeholder');
+  });
+  function applyPlaceholders() {
+    var sel = document.querySelector('.lang-select');
+    var lang = sel ? sel.value : 'ar';
+    var idx = lang === 'en' ? 0 : lang === 'tr' ? 1 : -1;
+    Object.keys(PH).forEach(function (id) {
+      var el = document.getElementById(id);
+      if (!el) return;
+      if (idx === -1) {
+        if (ORIGINAL[id] === null || ORIGINAL[id] === undefined) el.removeAttribute('placeholder');
+        else el.setAttribute('placeholder', ORIGINAL[id]);
+      } else {
+        el.setAttribute('placeholder', PH[id][idx]);
+      }
+    });
+  }
+  document.addEventListener('change', function (event) {
+    if (event.target && event.target.classList && event.target.classList.contains('lang-select')) {
+      setTimeout(applyPlaceholders, 0);
+      setTimeout(applyPlaceholders, 400);
+    }
+  });
+  applyPlaceholders();
+  setTimeout(applyPlaceholders, 300);
+  setTimeout(applyPlaceholders, 1200);
+})();
