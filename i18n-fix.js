@@ -52,7 +52,7 @@
     ['لا ننشر قوائم جاهزة بالأسعار، لأن المتاح يتغيّر بسرعة. أخبرنا بما تبحث عنه، وسنعلمك بما هو متاح فعلياً.','We do not publish ready-made price lists, because availability changes quickly. Tell us what you are looking for and we will let you know what is actually available.','Hazır fiyat listeleri yayımlamıyoruz, çünkü müsaitlik hızla değişiyor. Ne aradığınızı söyleyin, gerçekten mevcut olanı size bildirelim.'],
     ['شقق سكنية','Residential apartments','Konut daireleri'],
     ['للبيع أو التأجير، جاهزة للسكن أو قيد التنفيذ ضمن مشاريعنا.','For sale or rent, ready to live in or under construction within our projects.','Satılık veya kiralık, oturmaya hazır ya da projelerimiz kapsamında inşaatı sürüyor.'],
-    ['محلات تجارية','Commercial shops','Ticari dükkânlar'],
+    ['محلات تجارية','Commercial shops','Ticari dükkânlar'],['كتيّب البناء السكني والتجاري','Residential and commercial building booklet','Konut ve ticari bina kitapçığı'],
     ['محلات على شوارع رئيسية وداخل الأحياء، للبيع أو التأجير.','Shops on main streets and inside neighbourhoods, for sale or rent.','Ana caddelerde ve mahalle içlerinde satılık veya kiralık dükkânlar.'],
     ['للشراء أو الاستثمار، مع مراجعة وضع الأرض قبل أي خطوة.','For purchase or investment, with a review of the land status before any step.','Satın alma veya yatırım için, herhangi bir adımdan önce arsa durumu incelenerek.'],
     ['اسأل عن المتاح','Ask about availability','Müsaitliği sorun'],
