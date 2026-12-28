@@ -284,11 +284,11 @@
     } else {
       var alertEl = document.getElementById('rq-alert');
       lines = [m.request, m.name + ': ' + field('rq-name'), m.tel + ': ' + phone,
-        m.goal + ': ' + selectedText('rq-goal'), m.type + ': ' + selectedText('rq-type'),
+        m.goal + ': ' + selectedText('rq-purpose'), m.type + ': ' + selectedText('rq-type'),
         m.area + ': ' + selectedText('rq-area'), m.rooms + ': ' + selectedText('rq-rooms'),
         m.size + ': ' + field('rq-size') + ' m²',
         m.alert + ': ' + (alertEl && alertEl.checked ? m.yes : m.no),
-        m.details + ': ' + field('rq-details')];
+        m.details + ': ' + field('rq-notes')];
     }
     var message = lines.join('\n');
     var byEmail = button.id === 'cmail' || /email|e-posta/i.test(label);
