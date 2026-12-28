@@ -3,6 +3,7 @@
   'use strict';
   var ROWS = [
     ['خدماتنا','Our services','Hizmetlerimiz'],
+    
     ['أسئلة شائعة','Frequently asked questions','Sık sorulan sorular'],
     ['استشارة','Consultation','Danışmanlık'],
     ['عربي','Arabic','Arapça'],
@@ -60,6 +61,8 @@
     ['المعضمية','Muadamiyat al-Sham','Muadamiye'],
     ['صحنايا','Sahnaya','Sahnaya'],
     ['جديدة عرطوز','Jdeidet Artouz','Cedidet Artuz'],
+['اسمك','Your name','Adınız'],
+['مثال: أرغب في شقة بغرفتين في داريا، أو لديّ محل للإيجار','Example: I am looking for a two-room apartment in Daraya, or I have a shop to rent','Örnek: Daraya’da iki odalı bir daire arıyorum veya kiralık bir dükkânım var'],
     ['المزة','Mezzeh','Mezze'],
     ['كفرسوسة','Kafr Sousa','Kafr Suse'],
     ['جرمانا','Jaramana','Ceramana'],
