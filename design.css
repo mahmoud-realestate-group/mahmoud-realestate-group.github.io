@@ -253,3 +253,7 @@ section{padding-top:clamp(64px,7vw,96px);padding-bottom:clamp(64px,7vw,96px)}
 
 /* Mobile: language only in the menu with full names, not on the top bar */
 @media(max-width:820px){.langs{display:none!important}.lang-letters{display:none!important}.menu-btn{margin-inline-start:auto}header nav .lang-full{display:flex}}
+
+/* Mobile: areas compact and tidy */
+@media(max-width:820px){.chips,.xchips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:520px;margin:26px auto}.chips span,.xchip{padding:8px 4px;font-size:13.5px;line-height:1.5;text-align:center;display:flex;align-items:center;justify-content:center;min-height:40px}.chips span:last-child,.xchip:last-child{grid-column:1/-1}}
+@media(max-width:380px){.chips,.xchips{grid-template-columns:repeat(2,1fr)}}
