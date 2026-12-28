@@ -34,11 +34,13 @@ a{text-decoration:none;color:inherit}
 header{position:sticky;top:0;z-index:20;background:#071d33;color:#fff;padding:12px 5%;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;box-shadow:0 4px 18px rgba(7,29,51,.18)}
 .logo{display:flex;align-items:center;gap:10px;color:#e8c766;font-size:22px;font-weight:bold}.logo img{width:46px;height:46px;border-radius:50%;object-fit:cover}
 .head-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.langs{display:flex;gap:4px}.langs button{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45);border-radius:18px;padding:7px 13px;font-family:inherit;cursor:pointer}.langs button.on{background:#e8c766;color:#071d33;border-color:#e8c766;font-weight:bold}
+.lang-menu{position:relative}.lang-menu summary{list-style:none;cursor:pointer;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45);border-radius:24px;padding:9px 18px;font-weight:bold}.lang-menu summary::-webkit-details-marker{display:none}.lang-menu summary:hover{border-color:#e8c766;color:#e8c766}
+.lang-menu ul{position:absolute;top:calc(100% + 10px);left:0;margin:0;padding:8px;list-style:none;background:#fff;color:#10233f;border-radius:14px;box-shadow:0 16px 36px rgba(7,29,51,.28);min-width:165px}
+.lang-menu li button{display:block;width:100%;text-align:start;background:none;border:0;padding:9px 14px;border-radius:9px;font-family:inherit;cursor:pointer;white-space:nowrap}.lang-menu li button:hover{background:#eef4fb}.lang-menu li button.on{background:#fff8e1;font-weight:bold}
 .wa{background:#25d366;color:#fff;padding:10px 20px;border-radius:24px;font-weight:bold;display:inline-block}.wa:hover{background:#1fb857}
 .wa-menu{position:relative}.wa-menu summary{list-style:none;cursor:pointer}.wa-menu summary::-webkit-details-marker{display:none}
 .wa-menu ul{position:absolute;top:calc(100% + 10px);left:0;margin:0;padding:8px;list-style:none;background:#fff;color:#10233f;border-radius:14px;box-shadow:0 16px 36px rgba(7,29,51,.28);min-width:215px}
-[dir="ltr"] .wa-menu ul{left:auto;right:0}
+[dir="ltr"] .wa-menu ul,[dir="ltr"] .lang-menu ul{left:auto;right:0}
 .wa-menu li a{display:block;padding:9px 14px;border-radius:9px;white-space:nowrap}.wa-menu li a:hover{background:#eef4fb}
 .wa-menu li:first-child a{color:#128c4a;font-weight:bold;border-bottom:1px solid #e1e8f0;border-radius:9px 9px 0 0}
 .hero{background:linear-gradient(135deg,#071d33,#14507e);color:#fff;padding:52px 5% 44px}.hero .k{color:#e8c766;font-weight:bold;margin:0}
@@ -68,11 +70,14 @@ footer{text-align:center;color:#5b6d82;padding:26px 16px;border-top:1px solid #e
 <header>
 <a class="logo" href="./"><img src="logo.webp" alt="لوغو محمود للعقارات">محمود للعقارات</a>
 <div class="head-actions">
-<div class="langs" role="group" aria-label="Language">
-<button type="button" data-lang="ar" class="on">عربي</button>
-<button type="button" data-lang="en">English</button>
-<button type="button" data-lang="tr">Türkçe</button>
-</div>
+<details class="lang-menu" id="langMenu">
+<summary id="langBtn" aria-label="Language">عربي ▾</summary>
+<ul>
+<li><button type="button" data-lang="ar" class="on">عربي</button></li>
+<li><button type="button" data-lang="en">English</button></li>
+<li><button type="button" data-lang="tr">Türkçe</button></li>
+</ul>
+</details>
 <details class="wa-menu">
 <summary class="wa">واتساب ▾</summary>
 <ul>
@@ -165,6 +170,7 @@ tr:{'محمود للعقارات':'Mahmoud Gayrimenkul','واتساب ▾':'What
 };
 var TITLES={ar:'محمود للعقارات | عقارات ومقاولات عامة في دمشق، سوريا',en:'Mahmoud Real Estate | Real estate & general contracting in Damascus, Syria',tr:'Mahmoud Gayrimenkul | Şam, Suriyede gayrimenkul ve genel müteahhitlik'};
 var PLACE={ar:'اسأل عن عقار أو خدمة…',en:'Ask about a property or service…',tr:'Bir gayrimenkul veya hizmet hakkında sorun…'};
+var LANGNAMES={ar:'عربي ▾',en:'English ▾',tr:'Türkçe ▾'};
 function setLang(l){LANG=l;document.documentElement.lang=l;document.documentElement.dir=(l==='ar'?'rtl':'ltr');document.title=TITLES[l];
 var dict=(l==='ar')?{}:Object.assign({},AREAS,T[l]);
 var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
@@ -176,9 +182,11 @@ var lead=n._ar.match(/^\s*/)[0],tail=n._ar.match(/\s*$/)[0];
 n.nodeValue=lead+((l==='ar')?core:(dict[core]||core))+tail;});
 document.querySelectorAll('optgroup').forEach(function(g){if(g._ar===undefined)g._ar=g.label;g.label=(l==='ar')?g._ar:(dict[g._ar]||g._ar);});
 document.getElementById('askText').placeholder=PLACE[l];
-document.querySelectorAll('.langs button').forEach(function(b){b.classList.toggle('on',b.dataset.lang===l);});
+document.querySelectorAll('.lang-menu button[data-lang]').forEach(function(b){b.classList.toggle('on',b.dataset.lang===l);});
+document.getElementById('langBtn').textContent=LANGNAMES[l];
+document.getElementById('langMenu').removeAttribute('open');
 try{localStorage.setItem('mahmoud-lang',l);}catch(e){}}
-document.querySelectorAll('.langs button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.lang);});});
+document.querySelectorAll('.lang-menu button[data-lang]').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.lang);});});
 document.querySelectorAll('.wa-menu a').forEach(function(a){a.addEventListener('click',function(){document.querySelector('.wa-menu').removeAttribute('open');});});
 document.getElementById('searchForm').addEventListener('submit',function(e){e.preventDefault();
 var ty=document.getElementById('fType').value,ki=document.getElementById('fKind').value,ar=document.getElementById('fArea').value,ro=document.getElementById('fRooms').value;
