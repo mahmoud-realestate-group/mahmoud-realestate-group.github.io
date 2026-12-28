@@ -79,8 +79,8 @@
     ['نعمل من داريا، على الكورنيش القديم، ونتابع عملنا في دمشق وريفها. وإن كان عقارك في منطقة أخرى، فاسألنا — فقد نستطيع المساعدة أو دلّك على الطريق الصحيح.','We work from Daraya, on the old corniche, and follow our work in Damascus and its countryside. If your property is in another area, ask us — we may be able to help or point you in the right direction.','Daraya\'da, eski kordon boyundan çalışıyor, Şam ve kırsalındaki işlerimizi takip ediyoruz. Gayrimenkulünüz başka bir bölgedeyse bize sorun — yardımcı olabilir ya da sizi doğru yöne yönlendirebiliriz.'],
     ['بناء سكني وتجاري في داريا قيد التنفيذ','Residential and commercial building under construction in Daraya','Daraya\'da inşaatı süren konut ve ticari bina'],
     ['مخطط بناء سكني وتجاري في داريا','Plan of the residential and commercial building in Daraya','Daraya\'daki konut ve ticari binanın planı'],
-    ['صورة مشروع داريا','Photo of the Daraya project','Daraya projesi fotoğrafı'],
-    ['مخطط مشروع داريا','Daraya project plan','Daraya proje planı'],
+    ['صورة البناء السكني والتجاري','Photo of the residential and commercial building','Konut ve ticari bina fotoğrafı'],
+    ['مخطط البناء السكني والتجاري','Residential and commercial building plan','Konut ve ticari bina planı'],
 
     ['لماذا تختارنا؟','Why choose us?','Neden bizi seçmelisiniz?'],
     ['لا وعود مبالغًا فيها؛ هذه طريقتنا في العمل ببساطة.','No exaggerated promises; this is simply how we work.','Abartılı vaatler yok; çalışma şeklimiz kısaca budur.'],
@@ -244,7 +244,7 @@
       event.preventDefault(); event.stopPropagation();
       var en = target === 'en';
       var html = '<!doctype html><html lang="' + target + '"><head><meta charset="utf-8"><title>' +
-        (en ? 'Daraya Project Booklet — Mahmoud Real Estate' : 'Daraya Projesi Kitapçığı — Mahmoud Gayrimenkul') +
+        (en ? 'Residential and Commercial Building Booklet — Mahmoud Real Estate' : 'Konut ve Ticari Bina Kitapçığı — Mahmoud Gayrimenkul') +
         '</title><style>body{font-family:Arial,sans-serif;margin:0;background:#f7f3ea;color:#0b2239}main{max-width:760px;margin:40px auto;background:#fff;padding:40px;border-top:8px solid #c9a24b}h1{color:#0b2239}h2{color:#9a7b2d}</style></head><body><main><h1>' +
         (en ? 'Mahmoud Real Estate' : 'Mahmoud Gayrimenkul') + '</h1><h2>' +
         (en ? 'Residential and commercial building in Daraya' : 'Daraya\'da konut ve ticari bina') + '</h2><p>' +
@@ -357,3 +357,7 @@
   setTimeout(applyPlaceholders, 300);
   setTimeout(applyPlaceholders, 1200);
 })();
+
+
+/* Mobile: small language letters on top (عربي EN TR), full language names in the menu */
+(function(){function init(){var sel=document.querySelector('header select');if(!sel||document.querySelector('.lang-letters'))return;function setLang(v){if(sel.value!==v){sel.value=v;sel.dispatchEvent(new Event('change',{bubbles:true}));sel.dispatchEvent(new Event('input',{bubbles:true}));}sync();}var box=document.createElement('div');box.className='lang-letters';box.setAttribute('role','group');box.setAttribute('aria-label','Language');[['ar','عربي'],['en','EN'],['tr','TR']].forEach(function(p){var b=document.createElement('button');b.type='button';b.textContent=p[1];b.dataset.lang=p[0];b.addEventListener('click',function(){setLang(p[0]);});box.appendChild(b);});sel.parentNode.insertBefore(box,sel.nextSibling);var nav=document.querySelector('header nav');if(nav){var full=document.createElement('div');full.className='lang-full';[['ar','العربية'],['en','English'],['tr','Türkçe']].forEach(function(p){var b=document.createElement('button');b.type='button';b.textContent=p[1];b.dataset.lang=p[0];b.addEventListener('click',function(){setLang(p[0]);});full.appendChild(b);});nav.appendChild(full);}function sync(){document.querySelectorAll('.lang-letters button,.lang-full button').forEach(function(b){b.classList.toggle('on',b.dataset.lang===sel.value);});}sel.addEventListener('change',sync);sync();}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();})();
