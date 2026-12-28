@@ -248,8 +248,8 @@
         '</title><style>body{font-family:Arial,sans-serif;margin:0;background:#f7f3ea;color:#0b2239}main{max-width:760px;margin:40px auto;background:#fff;padding:40px;border-top:8px solid #c9a24b}h1{color:#0b2239}h2{color:#9a7b2d}</style></head><body><main><h1>' +
         (en ? 'Mahmoud Real Estate' : 'Mahmoud Gayrimenkul') + '</h1><h2>' +
         (en ? 'Residential and commercial building in Daraya' : 'Daraya\'da konut ve ticari bina') + '</h2><p>' +
-        (en ? 'A residential and commercial building under construction near the Daraya civil registry. Building area 600 m², natural stone façades, a water well and a lift. Reservation is open, with payment in stages under a written agreement linked to construction progress.'
-            : 'Daraya nüfus müdürlüğü yakınında inşaatı süren konut ve ticari bina. Bina alanı 600 m², doğal taş cepheler, su kuyusu ve asansör. Rezervasyon açık, ödeme inşaat ilerlemesine bağlı yazılı anlaşmayla aşamalar hâlinde yapılır.') +
+        (en ? 'A residential and commercial building under construction near the Daraya civil registry. Building area 600 m² over 4 floors, with 6 residential apartments on each floor, a 600 m² basement and commercial shops, natural stone façades, a water well and a lift. Reservation is open, with payment in stages under a written agreement linked to construction progress.'
+            : 'Daraya nüfus müdürlüğü yakınında inşaatı süren konut ve ticari bina. Bina alanı 600 m²; 4 katlıdır ve her katta 6 konut dairesi vardır; 600 m² bodrum ve ticari dükkânlar bulunur; doğal taş cepheler, su kuyusu ve asansör vardır. Rezervasyon açık, ödeme inşaat ilerlemesine bağlı yazılı anlaşmayla aşamalar hâlinde yapılır.') +
         '</p><h2>' + (en ? 'Our services' : 'Hizmetlerimiz') + '</h2><p>' +
         (en ? 'Contracting and construction, rebuilding and restoration, finishing, and buying, selling and renting.'
             : 'Müteahhitlik ve inşaat, yeniden inşa ve restorasyon, ince işler ile alım, satım ve kiralama.') +
