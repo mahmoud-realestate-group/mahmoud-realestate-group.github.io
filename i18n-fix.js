@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var ROWS = [
-    ['خدماتنا','Our services','Hizmetlerimiz'],['تقييم الزبائن','Customer rating','Müşteri değerlendirmesi'],['تقييم زبائننا','Our customers\' rating','Müşteri değerlendirmemiz'],['بناءً على 3 تقييمات على جوجل','Based on 3 reviews on Google','Google üzerinde 3 değerlendirmeye göre'],['رأيك يهمنا، ويساعدنا على تطوير خدمتنا.','Your opinion matters to us and helps us improve our service.','Görüşünüz bizim için önemli ve hizmetimizi geliştirmemize yardımcı olur.'],['قيّم خدمتنا على جوجل','Rate our service on Google','Hizmetimizi Google üzerinde değerlendirin'],['اقرأ تقييمات الزبائن','Read customer reviews','Müşteri değerlendirmelerini okuyun'],
+    ['خدماتنا','Our services','Hizmetlerimiz'],['تقييم الزبائن','Customer rating','Müşteri değerlendirmesi'],['تقييم زبائننا','Our customers\' rating','Müşteri değerlendirmemiz'],['بناءً على 3 تقييمات على جوجل','Based on 3 reviews on Google','Google üzerinde 3 değerlendirmeye göre'],['تقييمك يسعدنا ويساعدنا على تطوير خدماتنا.','Your rating makes us happy and helps us improve our services.','Değerlendirmeniz bizi mutlu eder ve hizmetlerimizi geliştirmemize yardımcı olur.'],['قيّم خدمتنا على جوجل','Rate our service on Google','Hizmetimizi Google üzerinde değerlendirin'],['اقرأ تقييمات الزبائن','Read customer reviews','Müşteri değerlendirmelerini okuyun'],
     
     ['أسئلة شائعة','Frequently asked questions','Sık sorulan sorular'],
     ['استشارة','Consultation','Danışmanlık'],
